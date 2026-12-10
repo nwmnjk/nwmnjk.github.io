@@ -16,6 +16,6 @@ then where surface
 threshold beyond  
 silent no more
 
-<br>
-<br>
 *written in situ*
+
+© DUCHAMPLAE STUDIOS USA
