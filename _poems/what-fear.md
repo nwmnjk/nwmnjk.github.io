@@ -20,3 +20,5 @@ somewhere to grow
 <br>
 <br>
 *written on behalf*
+
+© DUCHAMPLAE STUDIOS USA
