@@ -19,3 +19,5 @@ daylight a symmetry
 put simple
 sunshine above
 sees the below
+
+© DUCHAMPLAE STUDIOS USA
