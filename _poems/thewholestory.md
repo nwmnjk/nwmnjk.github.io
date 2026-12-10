@@ -18,3 +18,5 @@ return unsigned
 
 kept left open  
 around terrific geometer
+
+© DUCHAMPLAE STUDIOS USA
