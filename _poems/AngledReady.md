@@ -16,3 +16,5 @@ Final Ending
 or just
 
 Version(x) vRe:F Redux
+
+© DUCHAMPLAE STUDIOS USA
