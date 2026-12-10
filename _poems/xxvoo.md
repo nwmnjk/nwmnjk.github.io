@@ -14,3 +14,5 @@ beyond only
 beyond every
 
 only, just, beyond
+
+© DUCHAMPLAE STUDIOS USA
