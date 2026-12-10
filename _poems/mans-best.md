@@ -56,3 +56,5 @@ it is not under control,
 the future remains, undelivered
 
 *arrived together alongside*
+
+© DUCHAMPLAE STUDIOS USA
